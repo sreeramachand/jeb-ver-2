@@ -6,12 +6,16 @@
     "node": ">=22.12.0"
   },
   "scripts": {
+    "start": "astro dev",
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "^6.1.5"
+    "@tailwindcss/vite": "^4.2.2",
+    "@wp-block-tools/styles": "^1.6.8",
+    "astro": "^6.1.5",
+    "tailwindcss": "^4.2.2"
   }
 }
